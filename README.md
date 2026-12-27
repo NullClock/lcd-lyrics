@@ -27,6 +27,8 @@ You can get time-synced lyrics in the LRC format from several providers. I will 
 - LRC.RED - [https://lrc.red/](https://lrc.red/)
 - LRCLIB - [https://lrclib.net](https://lrclib.net)
 
+Place your LRC file in ``lrcp/lyrics.lrc``.
+
 ### Automatic fetch using dl.py
 On your Pi Pico's Micropython REPL/Terminal, start the interactive dl.py program.
 
