@@ -40,3 +40,7 @@ import lrcp.dl
 ```
 
 After that dl.py will automatically take over the terminal and ask for your WiFi info and the song details.
+
+### Useful resources
+
+[TTML to LRC converter](https://lrcsong.com/tools/converters/ttml-to-lrc#tool)
